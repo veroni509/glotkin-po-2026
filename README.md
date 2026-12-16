@@ -25,3 +25,11 @@ python -c "from converter import f_to_c; print(f_to_c(77))"
 python -c "from converter import km_to_miles; print(km_to_miles(10))"
 
 Автор: Максим Глоткин, студент группы ИСП346
+## Настройка среды разработки
+
+1. Откройте папку проекта в Visual Studio Code.
+2. Установите рекомендуемые расширения Python и EditorConfig.
+3. Отступы, кодировка и правила оформления применятся автоматически.
+4. Откройте converter.py и нажмите F5 для запуска с отладкой.
+
+Настройки среды разработки хранятся в папке .vscode и файле .editorconfig.
