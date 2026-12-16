@@ -24,4 +24,4 @@ python -c "from converter import f_to_c; print(f_to_c(77))"
 
 python -c "from converter import km_to_miles; print(km_to_miles(10))"
 
-Автор: Максим Глоткин
+Автор: М. Глоткин
