@@ -1,6 +1,6 @@
 def c_to_f(c):
     """Переводит градусы Цельсия в Фаренгейты."""
-    return c * 9 / 5 + 32
+    return round(c * 9 / 5 + 32, 2)
 def km_to_miles(km):
     return km / 1.609344
 def f_to_c(f):
