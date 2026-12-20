@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конвертер величин (клиент + сервер)</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 420px; margin: 40px auto; padding: 0 16px; }
+    label { display: block; margin-top: 12px; }
+    input, select, button { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 16px; }
+    #result { margin-top: 16px; font-weight: bold; }
+    #error { margin-top: 8px; color: #c0392b; min-height: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>Конвертер величин</h1>
+
+  <form id="convert-form">
+    <label for="value">Значение</label>
+    <input id="value" type="number" step="any" min="-1000000" max="1000000" required>
+    <label for="pair">Направление перевода</label>
+    <select id="pair">
+      <option value="c,f">Цельсий → Фаренгейт</option>
+      <option value="f,c">Фаренгейт → Цельсий</option>
+      <option value="km,mi">Километры → Мили</option>
+      <option value="kg,lb">Килограммы → Фунты</option>
+      <option value="lb,kg">Фунты → Килограммы</option>
+    </select>
+    <button type="submit">Преобразовать</button>
+  </form>
+
+  <p id="error" role="alert"></p>
+  <p id="result" aria-live="polite"></p>
+
+  <script src="app.js"></script>
+</body>
+</html>
